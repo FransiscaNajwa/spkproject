@@ -1,0 +1,214 @@
+D:\PENS '23\SMT 5\prak spk\spk\spk\obj\Debug\net9.0-windows\spk.csproj.AssemblyReference.cache
+D:\PENS '23\SMT 5\prak spk\spk\spk\obj\Debug\net9.0-windows\MainWindow.baml
+D:\PENS '23\SMT 5\prak spk\spk\spk\obj\Debug\net9.0-windows\MainWindow.g.cs
+D:\PENS '23\SMT 5\prak spk\spk\spk\obj\Debug\net9.0-windows\App.g.cs
+D:\PENS '23\SMT 5\prak spk\spk\spk\obj\Debug\net9.0-windows\spk_MarkupCompile.cache
+D:\PENS '23\SMT 5\prak spk\spk\spk\obj\Debug\net9.0-windows\spk.g.resources
+D:\PENS '23\SMT 5\prak spk\spk\spk\obj\Debug\net9.0-windows\spk.GeneratedMSBuildEditorConfig.editorconfig
+D:\PENS '23\SMT 5\prak spk\spk\spk\obj\Debug\net9.0-windows\spk.AssemblyInfoInputs.cache
+D:\PENS '23\SMT 5\prak spk\spk\spk\obj\Debug\net9.0-windows\spk.AssemblyInfo.cs
+D:\PENS '23\SMT 5\prak spk\spk\spk\obj\Debug\net9.0-windows\spk.csproj.CoreCompileInputs.cache
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\spk.exe
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\spk.deps.json
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\spk.runtimeconfig.json
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\spk.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\spk.pdb
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\HarfBuzzSharp.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\OpenTK.Audio.OpenAL.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\OpenTK.Compute.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\OpenTK.Core.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\GLWpfControl.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\OpenTK.Graphics.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\OpenTK.Input.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\OpenTK.Mathematics.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\OpenTK.Windowing.Common.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\OpenTK.Windowing.Desktop.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\OpenTK.Windowing.GraphicsLibraryFramework.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\PdfSharpCore.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\ScottPlot.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\ScottPlot.WPF.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\ICSharpCode.SharpZipLib.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\SixLabors.Fonts.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\SixLabors.ImageSharp.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\SixLabors.ImageSharp.Drawing.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\SkiaSharp.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\SkiaSharp.HarfBuzz.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\SkiaSharp.Views.Desktop.Common.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\SkiaSharp.Views.WPF.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\TeeChart.WPF.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\TeeChart.WinForm.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\TeeChart.Xaml.WPF.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\TeeChart.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\System.Composition.AttributedModel.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\System.Composition.Convention.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\System.Composition.Hosting.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\System.Composition.Runtime.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\System.Composition.TypedParts.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\System.IO.Ports.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\de\PdfSharpCore.resources.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-arm\native\libHarfBuzzSharp.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-arm64\native\libHarfBuzzSharp.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-loongarch64\native\libHarfBuzzSharp.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-musl-arm\native\libHarfBuzzSharp.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-musl-arm64\native\libHarfBuzzSharp.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-musl-loongarch64\native\libHarfBuzzSharp.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-musl-riscv64\native\libHarfBuzzSharp.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-musl-x64\native\libHarfBuzzSharp.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-riscv64\native\libHarfBuzzSharp.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-x64\native\libHarfBuzzSharp.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-x86\native\libHarfBuzzSharp.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\osx\native\libHarfBuzzSharp.dylib
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\win-arm64\native\libHarfBuzzSharp.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\win-x64\native\libHarfBuzzSharp.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\win-x86\native\libHarfBuzzSharp.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-x64\native\libglfw.so.3
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\osx-arm64\native\libglfw.3.dylib
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\osx-x64\native\libglfw.3.dylib
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\win-x64\native\glfw3.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\win-x86\native\glfw3.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\android-arm\native\libSystem.IO.Ports.Native.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\android-arm64\native\libSystem.IO.Ports.Native.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\android-x64\native\libSystem.IO.Ports.Native.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\android-x86\native\libSystem.IO.Ports.Native.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-arm\native\libSystem.IO.Ports.Native.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-arm64\native\libSystem.IO.Ports.Native.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-bionic-arm64\native\libSystem.IO.Ports.Native.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-bionic-x64\native\libSystem.IO.Ports.Native.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-musl-arm\native\libSystem.IO.Ports.Native.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-musl-arm64\native\libSystem.IO.Ports.Native.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-musl-x64\native\libSystem.IO.Ports.Native.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-x64\native\libSystem.IO.Ports.Native.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\maccatalyst-arm64\native\libSystem.IO.Ports.Native.dylib
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\maccatalyst-x64\native\libSystem.IO.Ports.Native.dylib
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\osx-arm64\native\libSystem.IO.Ports.Native.dylib
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\osx-x64\native\libSystem.IO.Ports.Native.dylib
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-arm\native\libSkiaSharp.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-arm64\native\libSkiaSharp.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-loongarch64\native\libSkiaSharp.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-musl-arm\native\libSkiaSharp.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-musl-arm64\native\libSkiaSharp.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-musl-loongarch64\native\libSkiaSharp.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-musl-riscv64\native\libSkiaSharp.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-musl-x64\native\libSkiaSharp.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-riscv64\native\libSkiaSharp.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-x64\native\libSkiaSharp.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-x86\native\libSkiaSharp.so
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\osx\native\libSkiaSharp.dylib
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\win-arm64\native\libSkiaSharp.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\win-x64\native\libSkiaSharp.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\win-x86\native\libSkiaSharp.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\unix\lib\net9.0\System.IO.Ports.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\bin\Debug\net9.0-windows\runtimes\win\lib\net9.0\System.IO.Ports.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\obj\Debug\net9.0-windows\spk.csproj.Up2Date
+D:\PENS '23\SMT 5\prak spk\spk\spk\obj\Debug\net9.0-windows\spk.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\obj\Debug\net9.0-windows\refint\spk.dll
+D:\PENS '23\SMT 5\prak spk\spk\spk\obj\Debug\net9.0-windows\spk.pdb
+D:\PENS '23\SMT 5\prak spk\spk\spk\obj\Debug\net9.0-windows\spk.genruntimeconfig.cache
+D:\PENS '23\SMT 5\prak spk\spk\spk\obj\Debug\net9.0-windows\ref\spk.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\spk.exe
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\spk.deps.json
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\spk.runtimeconfig.json
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\spk.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\spk.pdb
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\HarfBuzzSharp.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\OpenTK.Audio.OpenAL.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\OpenTK.Compute.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\OpenTK.Core.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\GLWpfControl.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\OpenTK.Graphics.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\OpenTK.Input.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\OpenTK.Mathematics.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\OpenTK.Windowing.Common.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\OpenTK.Windowing.Desktop.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\OpenTK.Windowing.GraphicsLibraryFramework.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\PdfSharpCore.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\ScottPlot.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\ScottPlot.WPF.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\ICSharpCode.SharpZipLib.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\SixLabors.Fonts.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\SixLabors.ImageSharp.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\SixLabors.ImageSharp.Drawing.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\SkiaSharp.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\SkiaSharp.HarfBuzz.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\SkiaSharp.Views.Desktop.Common.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\SkiaSharp.Views.WPF.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\TeeChart.WPF.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\TeeChart.WinForm.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\TeeChart.Xaml.WPF.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\TeeChart.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\System.Composition.AttributedModel.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\System.Composition.Convention.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\System.Composition.Hosting.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\System.Composition.Runtime.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\System.Composition.TypedParts.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\System.IO.Ports.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\de\PdfSharpCore.resources.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-arm\native\libHarfBuzzSharp.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-arm64\native\libHarfBuzzSharp.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-loongarch64\native\libHarfBuzzSharp.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-musl-arm\native\libHarfBuzzSharp.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-musl-arm64\native\libHarfBuzzSharp.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-musl-loongarch64\native\libHarfBuzzSharp.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-musl-riscv64\native\libHarfBuzzSharp.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-musl-x64\native\libHarfBuzzSharp.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-riscv64\native\libHarfBuzzSharp.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-x64\native\libHarfBuzzSharp.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-x86\native\libHarfBuzzSharp.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\osx\native\libHarfBuzzSharp.dylib
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\win-arm64\native\libHarfBuzzSharp.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\win-x64\native\libHarfBuzzSharp.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\win-x86\native\libHarfBuzzSharp.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-x64\native\libglfw.so.3
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\osx-arm64\native\libglfw.3.dylib
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\osx-x64\native\libglfw.3.dylib
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\win-x64\native\glfw3.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\win-x86\native\glfw3.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\android-arm\native\libSystem.IO.Ports.Native.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\android-arm64\native\libSystem.IO.Ports.Native.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\android-x64\native\libSystem.IO.Ports.Native.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\android-x86\native\libSystem.IO.Ports.Native.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-arm\native\libSystem.IO.Ports.Native.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-arm64\native\libSystem.IO.Ports.Native.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-bionic-arm64\native\libSystem.IO.Ports.Native.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-bionic-x64\native\libSystem.IO.Ports.Native.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-musl-arm\native\libSystem.IO.Ports.Native.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-musl-arm64\native\libSystem.IO.Ports.Native.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-musl-x64\native\libSystem.IO.Ports.Native.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-x64\native\libSystem.IO.Ports.Native.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\maccatalyst-arm64\native\libSystem.IO.Ports.Native.dylib
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\maccatalyst-x64\native\libSystem.IO.Ports.Native.dylib
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\osx-arm64\native\libSystem.IO.Ports.Native.dylib
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\osx-x64\native\libSystem.IO.Ports.Native.dylib
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-arm\native\libSkiaSharp.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-arm64\native\libSkiaSharp.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-loongarch64\native\libSkiaSharp.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-musl-arm\native\libSkiaSharp.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-musl-arm64\native\libSkiaSharp.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-musl-loongarch64\native\libSkiaSharp.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-musl-riscv64\native\libSkiaSharp.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-musl-x64\native\libSkiaSharp.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-riscv64\native\libSkiaSharp.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-x64\native\libSkiaSharp.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\linux-x86\native\libSkiaSharp.so
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\osx\native\libSkiaSharp.dylib
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\win-arm64\native\libSkiaSharp.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\win-x64\native\libSkiaSharp.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\win-x86\native\libSkiaSharp.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\unix\lib\net9.0\System.IO.Ports.dll
+D:\SPK\spk project\spk\spk\bin\Debug\net9.0-windows\runtimes\win\lib\net9.0\System.IO.Ports.dll
+D:\SPK\spk project\spk\spk\obj\Debug\net9.0-windows\spk.csproj.AssemblyReference.cache
+D:\SPK\spk project\spk\spk\obj\Debug\net9.0-windows\MainWindow.baml
+D:\SPK\spk project\spk\spk\obj\Debug\net9.0-windows\MainWindow.g.cs
+D:\SPK\spk project\spk\spk\obj\Debug\net9.0-windows\App.g.cs
+D:\SPK\spk project\spk\spk\obj\Debug\net9.0-windows\spk_MarkupCompile.cache
+D:\SPK\spk project\spk\spk\obj\Debug\net9.0-windows\spk.g.resources
+D:\SPK\spk project\spk\spk\obj\Debug\net9.0-windows\spk.GeneratedMSBuildEditorConfig.editorconfig
+D:\SPK\spk project\spk\spk\obj\Debug\net9.0-windows\spk.AssemblyInfoInputs.cache
+D:\SPK\spk project\spk\spk\obj\Debug\net9.0-windows\spk.AssemblyInfo.cs
+D:\SPK\spk project\spk\spk\obj\Debug\net9.0-windows\spk.csproj.CoreCompileInputs.cache
+D:\SPK\spk project\spk\spk\obj\Debug\net9.0-windows\spk.csproj.Up2Date
+D:\SPK\spk project\spk\spk\obj\Debug\net9.0-windows\spk.dll
+D:\SPK\spk project\spk\spk\obj\Debug\net9.0-windows\refint\spk.dll
+D:\SPK\spk project\spk\spk\obj\Debug\net9.0-windows\spk.pdb
+D:\SPK\spk project\spk\spk\obj\Debug\net9.0-windows\spk.genruntimeconfig.cache
+D:\SPK\spk project\spk\spk\obj\Debug\net9.0-windows\ref\spk.dll
